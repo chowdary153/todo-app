@@ -18,7 +18,7 @@ function createTaskElement(taskText) {
     let span = document.createElement("span");
     span.innerText = taskText;
 
-    // ✅ Done button
+    //  Done button
     let doneBtn = document.createElement("button");
     doneBtn.innerText = "Done";
 
@@ -27,7 +27,7 @@ function createTaskElement(taskText) {
         saveTasks();
     };
 
-    // ❌ Delete button
+    //  Delete button
     let deleteBtn = document.createElement("button");
     deleteBtn.innerText = "Delete";
 
@@ -43,12 +43,12 @@ function createTaskElement(taskText) {
     document.getElementById("taskList").appendChild(li);
 }
 
-// 💾 Save tasks
+//  Save tasks
 function saveTasks() {
     localStorage.setItem("tasks", document.getElementById("taskList").innerHTML);
 }
 
-// 🔄 Load tasks
+//  Load tasks
 function loadTasks() {
     let saved = localStorage.getItem("tasks");
     if (saved) {
